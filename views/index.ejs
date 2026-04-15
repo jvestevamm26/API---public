@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<title>Random Meal</title>
+<link rel="stylesheet" href="/style.css">
+</head>
+
+<body>
+
+<h1>🍽️ Random Meal Generator</h1>
+
+<a href="/">
+<button>Get Another Meal</button>
+</a>
+
+<% if (meal) { %>
+
+<div class="card">
+
+<h2><%= meal.strMeal %></h2>
+
+<img src="<%= meal.strMealThumb %>" width="300">
+
+<p><strong>Category:</strong> <%= meal.strCategory %></p>
+
+<p><strong>Area:</strong> <%= meal.strArea %></p>
+
+<p><strong>Instructions:</strong></p>
+<p><%= meal.strInstructions %></p>
+
+
+</div>
+
+<% } %>
+
+</body>
+
+</html>
